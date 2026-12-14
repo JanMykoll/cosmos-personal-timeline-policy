@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Read-only reviewer demo · Cosmos Personal Timeline</title>
+<link rel="stylesheet" href="review.css">
+<script src="review.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <p class="eyebrow">Cosmos Personal Timeline</p>
+  <h1>Instagram reviewer demo</h1>
+  <p class="lede">An isolated demo with synthetic data. The controls below do not sign in to Instagram or call Meta.</p>
+</header>
+<section aria-labelledby="identity-title">
+  <div>
+    <h2 id="identity-title">1. Verify the test account</h2>
+    <p>Cosmos checks the selected professional account’s ID and username before reading a conversation.</p>
+  </div>
+  <div class="action">
+    <button id="verify">Verify demo account</button>
+    <button id="disconnect" type="button" hidden>Reset demo</button>
+  </div>
+  <p id="account-status" role="status">Demo account disconnected.</p>
+</section>
+<section aria-labelledby="thread-title">
+  <h2 id="thread-title">2. Load the seeded thread</h2>
+  <p>The demo contains one approved test contact with two sample inbound messages. Cosmos checks that the thread is one-to-one before creating the card.</p>
+  <button id="open-thread" disabled>Load test conversation</button>
+  <p id="thread-status" role="status"></p>
+  <article id="timeline-card" hidden>
+    <p class="eyebrow">Private timeline</p>
+    <h3>Instagram DM · Review contact</h3>
+    <p>Two inbound test messages ask whether the sample dog blanket is machine-washable and request its size guide.</p>
+    <h4>Open asks</h4>
+    <ul>
+      <li>Confirm washing instructions for the sample blanket.</li>
+      <li>Provide the sample size guide.</li>
+    </ul>
+  </article>
+</section>
+<footer><a href="../">Privacy policy</a><a href="../data-deletion.html">Data deletion</a></footer>
+</main>
+</body>
+</html>

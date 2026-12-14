@@ -1,0 +1,26 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #eaeaff;
+  background: #10131e;
+  line-height: 1.55;
+}
+* { box-sizing: border-box }
+body { margin: 0 }
+main { width: min(100% - 2rem, 48rem); margin: 4rem auto }
+header { margin: 0 0 1.75rem }
+h1, h2, h3, h4 { line-height: 1.2; margin: 0 }
+h1 { font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: -.045em }
+h2 { font-size: 1.2rem; letter-spacing: -.02em }
+.eyebrow { color: #b6aeff; font-weight: 650; margin: 0 0 .5rem }
+.lede, section p, footer { color: #c2c6dc }
+section { background: #191d2e; border: 1px solid #353b53; border-radius: 14px; padding: 1.3rem; margin: 1rem 0 }
+button { font: inherit; font-weight: 650; padding: .55rem .85rem; border-radius: 7px; cursor: pointer; background: #bbb0ff; color: #19142e; border: 1px solid transparent }
+button:disabled { opacity: .55; cursor: default }
+button:focus-visible, a:focus-visible { outline: 2px solid #eaeaff; outline-offset: 3px }
+#disconnect { background: #272845; color: #eaeaff; border-color: #68638a }
+article { margin-top: 1.25rem; padding: 1rem; border-left: 3px solid #aaa2f7; background: #24263e; border-radius: 7px }
+article ul { padding-left: 1.25rem }
+footer { display: flex; gap: 1rem; padding-top: .5rem }
+a { color: #cec7ff }
+[hidden] { display: none !important }
