@@ -1,0 +1,7 @@
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;line-height:1.6}
+body{margin:0;padding:clamp(1.2rem,5vw,4rem)}
+main{max-width:43rem;margin:auto}
+.app{font-size:.9rem;font-weight:650}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:.45em 0}
+h2{font-size:1.24rem;margin-top:1.65em}
+a{text-underline-offset:.15em}
